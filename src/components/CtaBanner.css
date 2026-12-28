@@ -1,0 +1,43 @@
+.cta-banner {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  background: linear-gradient(
+    135deg,
+    #060c13 0%,
+    rgba(201, 29, 29, 0.08) 50%,
+    #0e1825 100%
+  );
+}
+
+.cta-banner__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.cta-banner__title {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.cta-banner__subtitle {
+  max-width: 560px;
+  font-size: 16px;
+  line-height: 1.625;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+}
+
+@media (min-width: 768px) {
+  .cta-banner__title {
+    font-size: 36px;
+  }
+
+  .cta-banner__subtitle {
+    font-size: 18px;
+  }
+}
