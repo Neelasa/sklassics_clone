@@ -9,8 +9,6 @@ import { FloatingActions } from '../components/FloatingActions'
 export function Home() {
   return (
     <div className="page-shell">
-      <title>Sklassics - Home</title>
-      <meta name="description" content="Home page of Sklassics - Premium web designs, AI projects, and portfolio showcases." />
       <Navbar />
       <main>
         <HeroSection />

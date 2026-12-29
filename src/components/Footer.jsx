@@ -7,6 +7,7 @@ import {
   SOCIAL_LINKS,
   WORKING_HOURS,
 } from '../data/homeData'
+import { useContent } from '../services/contentService'
 import { Icon } from './Icons'
 import { Logo } from './Logo'
 import { StatCard } from './StatCard'
@@ -14,7 +15,7 @@ import { NewsletterCard } from './NewsletterCard'
 import './Footer.css'
 
 export function Footer() {
-  const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
+  const { stats } = useContent()
 
   return (
     <footer className="footer">
@@ -25,7 +26,7 @@ export function Footer() {
       <button
         type="button"
         className="footer__top-btn"
-        onClick={scrollToTop}
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         aria-label="Scroll to top"
       >
         <Icon name="arrow-up" size={18} />
@@ -33,7 +34,7 @@ export function Footer() {
 
       <div className="container footer__inner">
         <div className="footer__stats">
-          {FOOTER_STATS.map((stat) => (
+          {(Array.isArray(stats) && stats.length > 0 ? stats : FOOTER_STATS).map((stat) => (
             <StatCard key={stat.label} {...stat} />
           ))}
         </div>
@@ -44,8 +45,8 @@ export function Footer() {
 
         <div className="footer__directory">
           <div className="footer__brand-col">
-            <Link to="/" className="footer__logo">
-              <Logo height={48} />
+            <Link to="/" className="footer__logo" aria-label="Sklassics home">
+              <Logo height={48} variant="footer" />
             </Link>
             <p className="footer__tagline">
               Your one-stop destination for cutting-edge AI projects, stunning

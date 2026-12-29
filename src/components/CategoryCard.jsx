@@ -9,30 +9,13 @@ export function CategoryCard({ item }) {
   const cardContent = (
     <>
       <div className="category-card__media">
-        {image ? (
-          <img
-            src={image}
-            alt={item.placeholderLabel || item.title}
-            className="category-card__img"
-            style={{
-              objectFit: 'cover',
-              objectPosition: 'center',
-              width: '100%',
-              height: '100%',
-            }}
-            loading="lazy"
-            onError={e => {
-              e.target.onerror = null
-              e.target.src = ''
-            }}
-          />
-        ) : (
-          <PlaceholderImage
-            icon={item.icon}
-            label={item.placeholderLabel}
-            theme={item.theme}
-          />
-        )}
+        <PlaceholderImage
+          icon={item.icon}
+          label={item.placeholderLabel || item.title}
+          theme={item.theme}
+          image={image}
+          className="category-card__img"
+        />
         <div className="category-card__overlay" />
 
         {item.external && (

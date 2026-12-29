@@ -122,6 +122,21 @@
   margin-top: 10px;
   font-size: 12px;
   color: var(--text-dim);
+  line-height: 1.5;
+}
+
+.newsletter__hint--success {
+  color: #86efac;
+}
+
+.newsletter__hint--error {
+  color: #fca5a5;
+}
+
+.newsletter__input:disabled,
+.newsletter__btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
 }
 
 @media (min-width: 640px) {

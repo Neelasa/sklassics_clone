@@ -24,12 +24,45 @@
   margin-bottom: 16px;
 }
 
+.cta-banner__badge {
+  margin-bottom: 20px;
+}
+
 .cta-banner__subtitle {
   max-width: 560px;
   font-size: 16px;
   line-height: 1.625;
   color: var(--text-muted);
   margin-bottom: 32px;
+}
+
+.cta-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.cta-banner__secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 30px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+
+.cta-banner__secondary:hover {
+  border-color: var(--accent-border);
+  background: var(--bg-muted);
+  transform: translateY(-2px);
 }
 
 @media (min-width: 768px) {

@@ -4,7 +4,7 @@ import './CategoryGrid.css'
 
 export function CategoryGrid() {
   return (
-    <section className="categories" aria-label="Service categories">
+    <section id="categories" className="categories" aria-label="Service categories">
       <div className="container">
         <div className="categories__grid">
           {CATEGORIES.map((item) => (

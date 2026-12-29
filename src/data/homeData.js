@@ -25,6 +25,7 @@ export const CATEGORIES = [
     external: true,
     icon: 'car',
     theme: { from: '#1f2937', mid: '#3b1d22', to: '#111827', accent: '#f59e0b' },
+    image: '/images/live/cat-easyfindride.jpg',
     placeholderLabel: 'Ride Booking Photo',
   },
   {
@@ -39,6 +40,7 @@ export const CATEGORIES = [
     external: true,
     icon: 'help',
     theme: { from: '#1a2433', mid: '#263244', to: '#0f1722', accent: '#94a3b8' },
+    image: '/images/live/cat-prep.jpg',
     placeholderLabel: 'Exam Prep Photo',
   },
   {
@@ -53,6 +55,7 @@ export const CATEGORIES = [
     external: false,
     icon: 'brain',
     theme: { from: '#0f1d38', mid: '#2e1428', to: '#0c1322', accent: '#38bdf8' },
+    image: '/images/live/cat-ai-BaE8I_9H.jpg',
     placeholderLabel: 'AI / ML Dashboard Graphic',
   },
   {
@@ -67,6 +70,7 @@ export const CATEGORIES = [
     external: false,
     icon: 'briefcase',
     theme: { from: '#172336', mid: '#2d1c24', to: '#0d1522', accent: '#eb4747' },
+    image: '/images/live/cat-works-CExCa2Z3.jpg',
     placeholderLabel: 'Web App Showcase Graphic',
   },
   {
@@ -81,6 +85,7 @@ export const CATEGORIES = [
     external: false,
     icon: 'globe',
     theme: { from: '#132436', mid: '#1f3348', to: '#0b1623', accent: '#60a5fa' },
+    image: '/images/live/cat-webdesign-DCXlIbIu.jpg',
     placeholderLabel: 'Website Design Mockup',
   },
   {
@@ -95,6 +100,7 @@ export const CATEGORIES = [
     external: true,
     icon: 'graduation',
     theme: { from: '#202636', mid: '#3a2924', to: '#111622', accent: '#fbbf24' },
+    image: '/images/live/cat-tutor.jpg',
     placeholderLabel: 'Tutoring Session Photo',
   },
   {
@@ -109,6 +115,7 @@ export const CATEGORIES = [
     external: true,
     icon: 'presentation',
     theme: { from: '#1b2635', mid: '#283649', to: '#0f1621', accent: '#a78bfa' },
+    image: '/images/live/cat-workshops.jpg',
     placeholderLabel: 'Workshop Group Photo',
   },
   {
@@ -123,6 +130,7 @@ export const CATEGORIES = [
     external: true,
     icon: 'book',
     theme: { from: '#182534', mid: '#253944', to: '#0e1720', accent: '#34d399' },
+    image: '/images/live/cat-lms.jpg',
     placeholderLabel: 'Classroom Learning Photo',
   },
   {
@@ -137,6 +145,7 @@ export const CATEGORIES = [
     external: true,
     icon: 'bot',
     theme: { from: '#181834', mid: '#361b2f', to: '#0e1222', accent: '#e879f9' },
+    image: '/images/live/cat-ai-interview.jpg',
     placeholderLabel: 'AI Neural Art Placeholder',
   },
   {
@@ -151,6 +160,7 @@ export const CATEGORIES = [
     external: false,
     icon: 'heart',
     theme: { from: '#2f1924', mid: '#45222c', to: '#160f16', accent: '#fb7185' },
+    image: '/images/live/cat-wedding-XcldS4x6.jpg',
     placeholderLabel: 'Wedding Platform Graphic',
   },
   {
@@ -165,6 +175,7 @@ export const CATEGORIES = [
     external: false,
     icon: 'user',
     theme: { from: '#172235', mid: '#23324b', to: '#0d1523', accent: '#38bdf8' },
+    image: '/images/live/cat-profile-CEuCjWD4.jpg',
     placeholderLabel: 'Portfolio Showcase Graphic',
   },
   {
@@ -179,6 +190,7 @@ export const CATEGORIES = [
     external: true,
     icon: 'car',
     theme: { from: '#1c232d', mid: '#371e1e', to: '#10141c', accent: '#ef4444' },
+    image: '/images/live/cat-car-rental.jpg',
     placeholderLabel: 'Rental Car Photo',
   },
   {
@@ -193,6 +205,7 @@ export const CATEGORIES = [
     external: true,
     icon: 'rupee',
     theme: { from: '#16242f', mid: '#1f3636', to: '#0c161c', accent: '#2dd4bf' },
+    image: '/images/live/cat-loan.jpg',
     placeholderLabel: 'Finance Planning Photo',
   },
 ]
