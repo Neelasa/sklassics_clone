@@ -79,6 +79,20 @@ svg {
   padding-right: var(--container-pad);
 }
 
+@media (min-width: 640px) {
+  .container {
+    padding-left: var(--container-pad-tablet);
+    padding-right: var(--container-pad-tablet);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-left: var(--container-pad-desktop);
+    padding-right: var(--container-pad-desktop);
+  }
+}
+
 /* Shared Display Helpers */
 .gradient-text {
   background: var(--gradient-accent);
